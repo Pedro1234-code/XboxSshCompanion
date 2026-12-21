@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Xbox SSH Companion</string>
+    <string name="account">User: %s</string>
+    <string name="address">Xbox IP address</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="connecting">Connecting…</string>
+    <string name="connected">Connected</string>
+    <string name="enabling_installation">Enabling local app installation…</string>
+    <string name="installation_enabled">Sucessfully enabled app installation by Desktop Mode, Strawfox and Megler. You can now install PWAs, use the Desktop Mode Microsoft Store and install Android apps through Megler (in the future). You must do this every time the console reboots.</string>
+    <string name="installation_failed">The Xbox returned exit code %2$d for %1$s.</string>
+    <string name="installation_unconfirmed">The Xbox did not confirm completion for %1$s.</string>
+    <string name="enable_installation">Enable local app installation in Xbox</string>
+    <string name="instructions">Instructions</string>
+    <string name="invalid_ip">Enter the Xbox IP, for example 192.168.1.50, or paste its Device Portal URL.</string>
+    <string name="connection_closed">The SSH connection closed.</string>
+    <string name="password">SSH password</string>
+    <string name="password_hint">To find the password, go to Dev Home on the console and click \'Show Visual Studio pin\'.</string>
+    <string name="failure">Connection failed. Check the Xbox IP and the PIN.</string>
+    <string name="host_key">Xbox SSH host key</string>
+    <string name="confirm">Compare this fingerprint with the Xbox SSH host key before trusting it.\n\n%1$s\n%2$s</string>
+    <string name="trust">Trust and connect</string>
+    <string name="confirm_changed">The SSH key for %1$s changed. Verify the new fingerprint with the Xbox before trusting it.\n\nPrevious key\n%2$s\n\nNew key\n%3$s</string>
+    <string name="declined">Host key declined.</string>
+    <string name="help">1. Connect your phone and Xbox to the same network.\n2. On the Xbox, open Dev Home and find its IP address. Enter that IP in this app.\n3. In Dev Home, select Show Visual Studio PIN and keep the PIN visible.\n4. In this app, tap Connect and enter the PIN as your password.</string>
+    <string name="credit" translatable="false">Developed by Pedro Miguel</string>
+</resources>

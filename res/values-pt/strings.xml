@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Xbox SSH Companion</string>
+    <string name="account">Usuário: %s</string>
+    <string name="address">Endereço IP do Xbox</string>
+    <string name="connect">Conectar</string>
+    <string name="disconnect">Desconectar</string>
+    <string name="disconnected">Desconectado</string>
+    <string name="connecting">Conectando…</string>
+    <string name="connected">Conectado</string>
+    <string name="enabling_installation">Habilitando a instalação local de apps…</string>
+    <string name="enable_installation">Habilitar instalação local de apps no Xbox</string>
+    <string name="installation_enabled">A instalação de apps pelo Desktop Mode, Strawfox e Megler foi habilitada. Agora você pode instalar PWAs, usar a Microsoft Store no Desktop Mode e, no futuro, instalar apps Android pelo Megler. Repita este procedimento sempre que o Xbox reiniciar.</string>
+    <string name="installation_failed">O Xbox retornou o código %2$d para %1$s.</string>
+    <string name="installation_unconfirmed">O Xbox não confirmou a conclusão para %1$s.</string>
+    <string name="instructions">Instruções</string>
+    <string name="invalid_ip">Digite o IP do Xbox, por exemplo 192.168.1.50, ou cole o endereço do Device Portal.</string>
+    <string name="connection_closed">A conexão SSH foi encerrada.</string>
+    <string name="password">Senha SSH</string>
+    <string name="password_hint">Para encontrar a senha, abra o Dev Home no Xbox e selecione “Show Visual Studio PIN”.</string>
+    <string name="failure">Falha na conexão. Confira o IP do Xbox e o PIN.</string>
+    <string name="host_key">Chave SSH do Xbox</string>
+    <string name="confirm">Compare esta impressão digital com a da chave SSH do Xbox antes de confiar.\n\n%1$s\n%2$s</string>
+    <string name="trust">Confiar e conectar</string>
+    <string name="confirm_changed">A chave SSH de %1$s mudou. Confira a nova impressão digital com a do Xbox antes de confiar.\n\nChave anterior\n%2$s\n\nChave nova\n%3$s</string>
+    <string name="declined">Chave SSH recusada.</string>
+    <string name="help">1. Conecte o celular e o Xbox à mesma rede.\n2. No Xbox, abra o Dev Home e veja o endereço IP. Digite esse IP no app.\n3. No Dev Home, selecione Show Visual Studio PIN e mantenha o PIN na tela.\n4. No app, toque em Conectar e digite o PIN como senha.</string>
+</resources>
